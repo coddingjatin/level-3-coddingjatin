@@ -34,3 +34,7 @@ When the journey ends:
 - No shortcuts were taken
 
 Push your work to complete the level.
+
+---
+
+### Answer: Merge
